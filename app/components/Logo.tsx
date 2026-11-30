@@ -7,9 +7,9 @@ export const Logo: React.FC<{ className?: string; type?: 'full' | 'icon' }> = ({
       <div className={`relative w-10 h-10 ${className}`}>
         <Image 
           src="/logo.png" 
-          alt="Plateforme Centrale Icon" 
+          alt="Splateformes Icon" 
           fill 
-          className="object-contain"
+          className="object-contain mix-blend-screen"
         />
       </div>
     );
@@ -19,9 +19,9 @@ export const Logo: React.FC<{ className?: string; type?: 'full' | 'icon' }> = ({
     <div className={`relative h-16 w-64 ${className}`}>
       <Image 
         src="/logo.png" 
-        alt="Plateforme Centrale Logo" 
+        alt="Splateformes Logo" 
         fill 
-        className="object-contain object-left"
+        className="object-contain object-left mix-blend-screen"
         priority
       />
     </div>

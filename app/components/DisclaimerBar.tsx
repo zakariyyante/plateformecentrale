@@ -13,7 +13,7 @@ export const DisclaimerBar: React.FC = () => {
         
         <p className="text-xs md:text-sm text-slate-400 max-w-4xl font-medium leading-relaxed uppercase">
           LES PLATEFORMES ET LES OFFRES PEUVENT ÊTRE DANGEREUX : PERTES D&apos;ARGENT, CONFLITS FAMILIAUX, ADDICTION... 
-          RETROUVEZ NOS CONSEILS SUR <Link href="https://www.joueurs-info-service.fr/" className="text-cyan-400 hover:underline font-bold">JOUEURS-INFO-SERVICE.FR</Link> 
+          RETROUVEZ NOS CONSEILS SUR <Link href="https://www.joueurs-info-service.fr/" className="text-primary hover:underline font-bold">JOUEURS-INFO-SERVICE.FR</Link> 
           OU AU <span className="text-white font-black italic">09 74 75 13 13</span> (APPEL NON SURTAXÉ).
         </p>
       </div>

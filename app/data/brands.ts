@@ -11,13 +11,25 @@ export interface Brand {
 
 export const brands: Brand[] = [
   {
+        id: "PMU",
+        name: "PMU",
+        logo: "/brands/pmu.png",
+        rating: 9.6,
+        bonus: "JUSQU'À 100 € DE BONUS",
+        url: "https://www.pmu.fr/?gclid=",
+        isMobile: false,
+        votes: 12450,
+       
+      },
+  {
     id: "bwin",
-    name: "bwin",
+    name: "Bwin",
     logo: "/brands/bwin_dark.png",
-    rating: 9.9,
-    bonus: "VOTRE MISE REMBOURSÉE JUSQU'À 100€",
+    rating: 9.6,
+    bonus: "Votre mise remboursée jusqu'à 100€",
     url: "https://mediaserver.entainpartners.com/renderBanner.do?zoneId=2159573&clickid=",
-    isMobile: true,
-    votes: 4852,
+    isMobile: false,
+    votes: 12450,
+    
   }
 ];

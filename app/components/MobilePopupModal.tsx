@@ -70,15 +70,15 @@ export const MobilePopupModal: React.FC<MobilePopupModalProps> = ({ brands, gcli
             <h3 className="text-white font-black mb-6 uppercase text-xs tracking-[0.3em] italic">Pourquoi choisir ces plateformes ?</h3>
             <ul className="text-left text-sm text-slate-400 space-y-4 font-medium">
               <li className="flex gap-3">
-                <span className="text-cyan-400 font-bold">✦</span>
+                <span className="text-primary font-bold">✦</span>
                 Payouts instantanés sur mobile
               </li>
               <li className="flex gap-3">
-                <span className="text-cyan-400 font-bold">✦</span>
+                <span className="text-primary font-bold">✦</span>
                 Interface optimisée iOS/Android
               </li>
               <li className="flex gap-3">
-                <span className="text-cyan-400 font-bold">✦</span>
+                <span className="text-primary font-bold">✦</span>
                 Bonus spéciaux premier dépôt
               </li>
             </ul>
@@ -88,7 +88,7 @@ export const MobilePopupModal: React.FC<MobilePopupModalProps> = ({ brands, gcli
         {/* Modal Footer (Mini) */}
         <div className="p-8 bg-slate-950 border-t border-slate-900 text-center">
           <p className="text-[8px] text-slate-700 uppercase tracking-[0.4em] mb-4 font-black">
-            PLATEFORMECENTRALE.COM
+            SPLATEFORMES.COM
           </p>
           <div className="flex justify-center grayscale opacity-30">
             <Image src="/18+.png" alt="18+" width={32} height={32} />

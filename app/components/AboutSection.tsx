@@ -1,5 +1,4 @@
 import React from 'react';
-import Image from 'next/image';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -15,7 +14,7 @@ export const AboutSection: React.FC = () => {
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
         <div className="p-10 rounded-[2.5rem] bg-slate-900/40 border border-slate-800/50 backdrop-blur-sm relative overflow-hidden group">
-          <div className="absolute top-0 right-0 p-8 text-6xl font-black text-slate-800/20 italic group-hover:text-cyan-500/10 transition-colors">01</div>
+          <div className="absolute top-0 right-0 p-8 text-6xl font-black text-slate-800/20 italic group-hover:text-primary/10 transition-colors">01</div>
           <h3 className="text-2xl font-black text-white mb-8 italic uppercase tracking-tighter flex items-center gap-3">
             Audit de performance
           </h3>
@@ -25,10 +24,10 @@ export const AboutSection: React.FC = () => {
               'Contrôle permanent des bonus et des offres promotionnelles',
               'Vérification stricte des délais et méthodes de paiement',
               'Audit de la sûreté et du respect du cadre réglementaire ANJ',
-              'Protocole de scoring propriétaire Plateforme Centrale'
+              'Protocole de scoring propriétaire Splateformes'
             ].map((point, i) => (
               <li key={i} className="flex items-start gap-4">
-                <span className="text-cyan-400 font-bold mt-1.5 text-xs">✦</span>
+                <span className="text-primary font-bold mt-1.5 text-xs">✦</span>
                 <span className="leading-relaxed">{point}</span>
               </li>
             ))}

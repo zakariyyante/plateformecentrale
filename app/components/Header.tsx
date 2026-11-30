@@ -38,7 +38,7 @@ export const Header: React.FC = () => {
               <Link 
                 key={link.name} 
                 href={link.href}
-                className="text-[12px] font-black text-white hover:text-cyan-400 transition-colors tracking-[0.1em] uppercase"
+                className="text-[12px] font-black text-white hover:text-primary transition-colors tracking-[0.1em] uppercase"
               >
                 {link.name}
               </Link>
@@ -48,7 +48,7 @@ export const Header: React.FC = () => {
           <div className="hidden md:block">
             <Link 
               href="/#contact"
-              className="px-6 py-1.5 rounded-full border border-cyan-900/50 text-[10px] font-black text-cyan-400/80 tracking-[0.2em] hover:border-cyan-500 hover:text-cyan-400 transition-all uppercase"
+              className="px-6 py-1.5 rounded-full border border-primary/50 text-[10px] font-black text-primary/80 tracking-[0.2em] hover:border-accent hover:text-accent transition-all uppercase"
             >
               CONTACT
             </Link>
@@ -86,7 +86,7 @@ export const Header: React.FC = () => {
               key={link.name} 
               href={link.href}
               onClick={() => setIsMenuOpen(false)}
-              className="text-sm font-black text-white hover:text-cyan-400 transition-colors uppercase tracking-[0.2em]"
+              className="text-sm font-black text-white hover:text-primary transition-colors uppercase tracking-[0.2em]"
             >
               {link.name}
             </Link>
@@ -94,7 +94,7 @@ export const Header: React.FC = () => {
           <Link 
             href="/#contact"
             onClick={() => setIsMenuOpen(false)}
-            className="w-full py-3 rounded-xl border border-cyan-500 text-cyan-400 font-black text-center text-sm tracking-[0.2em] uppercase"
+            className="w-full py-3 rounded-xl border border-primary text-primary font-black text-center text-sm tracking-[0.2em] uppercase"
           >
             CONTACT
           </Link>

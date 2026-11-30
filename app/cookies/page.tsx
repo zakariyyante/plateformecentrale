@@ -7,7 +7,7 @@ export default function CookiesPolicy() {
       <h1 className="text-4xl font-black text-white mb-8 uppercase italic tracking-tighter">Politique de Cookies</h1>
       <div className="prose prose-invert prose-slate max-w-none text-slate-400 space-y-6 font-medium">
         <p>
-          Plateforme Centrale utilise des cookies pour améliorer votre expérience de navigation et analyser notre trafic.
+          Splateformes utilise des cookies pour améliorer votre expérience de navigation et analyser notre trafic.
         </p>
         
         <h2 className="text-2xl font-black text-white mt-8 mb-4 uppercase italic tracking-tighter">Qu&apos;est-ce qu&apos;un cookie ?</h2>
@@ -23,7 +23,7 @@ export default function CookiesPolicy() {
         </ul>
 
         <div className="mt-12 pt-8 border-t border-slate-800">
-          <Link href="/" className="text-cyan-400 hover:underline font-black uppercase tracking-widest text-xs">
+          <Link href="/" className="text-primary hover:underline font-black uppercase tracking-widest text-xs">
             ← Retour à l&apos;accueil
           </Link>
         </div>

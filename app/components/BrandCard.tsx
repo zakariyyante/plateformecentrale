@@ -15,7 +15,7 @@ interface WindowWithGtag extends Window {
   gtag_report_conversion?: (url: string) => void;
 }
 
-export const BrandCard: React.FC<BrandCardProps> = ({ brand, gclid, rank }) => {
+export const BrandCard: React.FC<BrandCardProps> = ({ brand, gclid }) => {
   const buildUrl = (url: string, gclidValue?: string) => {
     if (!gclidValue) return url;
     return `${url}${gclidValue}`;
@@ -81,11 +81,11 @@ export const BrandCard: React.FC<BrandCardProps> = ({ brand, gclid, rank }) => {
         <div className="flex flex-col items-center md:items-end gap-4 text-center md:text-right">
           <div className="flex items-center gap-3">
             <div className="px-2 py-0.5 rounded border border-slate-800 bg-slate-900/50 flex items-center gap-1.5">
-               <div className="w-1 h-1 rounded-full bg-cyan-500" />
+               <div className="w-1 h-1 rounded-full bg-primary" />
                <span className="text-[8px] font-black text-slate-500 uppercase tracking-widest">VÉRIFIÉ</span>
             </div>
-            <div className="px-4 py-1.5 rounded-full border border-cyan-900/30 bg-cyan-950/10">
-              <span className="text-[9px] font-black text-cyan-400 tracking-[0.2em] uppercase">BONUS EXCLUSIF</span>
+            <div className="px-4 py-1.5 rounded-full border border-primary/30 bg-primary/5">
+              <span className="text-[9px] font-black text-primary tracking-[0.2em] uppercase">BONUS EXCLUSIF</span>
             </div>
           </div>
           
@@ -98,7 +98,7 @@ export const BrandCard: React.FC<BrandCardProps> = ({ brand, gclid, rank }) => {
       {/* Full-width CTA Button */}
       <button 
         onClick={handleCardClick}
-        className="mt-10 w-full py-5 rounded-2xl bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 hover:brightness-110 transition-all shadow-[0_0_30px_rgba(34,211,238,0.2)] flex items-center justify-center group/btn overflow-hidden relative"
+        className="mt-10 w-full py-5 rounded-2xl bg-gradient-to-r from-primary to-accent hover:brightness-110 transition-all shadow-[0_0_30px_rgba(45,69,229,0.2)] flex items-center justify-center group/btn overflow-hidden relative"
       >
         <div className="absolute inset-0 bg-white/10 translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300" />
         <span className="relative z-10 text-white font-black uppercase tracking-[0.3em] text-sm italic">

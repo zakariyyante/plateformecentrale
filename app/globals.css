@@ -4,9 +4,9 @@
   --background: #020617;
   --foreground: #f8fafc;
   --card-bg: #0f172a;
-  --primary: #3b82f6;
-  --accent: #eab308;
-  --accent-foreground: #020617;
+  --primary: #2d45e5;
+  --accent: #9d4edd;
+  --accent-foreground: #ffffff;
 }
 
 @theme inline {

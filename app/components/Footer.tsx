@@ -13,12 +13,12 @@ export const Footer: React.FC = () => {
           <div className="col-span-1 md:col-span-2 flex flex-col gap-8">
             <Logo />
             <div className="flex flex-col gap-4">
-              <h4 className="text-[10px] font-black text-cyan-500 uppercase tracking-[0.3em] italic">DIVULGATION D&apos;AFFILIATION</h4>
+              <h4 className="text-[10px] font-black text-primary uppercase tracking-[0.3em] italic">DIVULGATION D&apos;AFFILIATION</h4>
               <p className="text-xs text-slate-500 leading-relaxed font-medium">
-                Plateforme Centrale opère comme un comparateur indépendant. Des rémunérations affiliées peuvent être perçues auprès des opérateurs mentionnés ici. Ces partenariats peuvent influer sur le classement des enseignes, sans toutefois altérer la neutralité de nos évaluations issues de tests concrets.
+                Splateformes opère comme un comparateur indépendant. Des rémunérations affiliées peuvent être perçues auprès des opérateurs mentionnés ici. Ces partenariats peuvent influer sur le classement des enseignes, sans toutefois altérer la neutralité de nos évaluations issues de tests concrets.
               </p>
-              <div className="px-3 py-1 rounded bg-slate-900 border border-cyan-900/30 inline-block w-fit">
-                 <span className="text-[9px] font-black text-cyan-400 uppercase tracking-widest">Contenu Publicitaire</span>
+              <div className="px-3 py-1 rounded bg-slate-900 border border-primary/30 inline-block w-fit">
+                 <span className="text-[9px] font-black text-primary uppercase tracking-widest">Contenu Publicitaire</span>
               </div>
             </div>
           </div>
@@ -26,19 +26,19 @@ export const Footer: React.FC = () => {
           <div className="flex flex-col gap-6">
             <h4 className="text-[10px] font-black text-white uppercase tracking-[0.3em] italic">Navigation</h4>
             <nav className="flex flex-col gap-3">
-              <Link href="/" className="text-sm font-medium text-slate-500 hover:text-cyan-400 transition-colors">Accueil</Link>
-              <Link href="/#brands" className="text-sm font-medium text-slate-500 hover:text-cyan-400 transition-colors">Marques</Link>
-              <Link href="/#guide" className="text-sm font-medium text-slate-500 hover:text-cyan-400 transition-colors">Guide</Link>
-              <Link href="/#about" className="text-sm font-medium text-slate-500 hover:text-cyan-400 transition-colors">À Propos</Link>
+              <Link href="/" className="text-sm font-medium text-slate-500 hover:text-primary transition-colors">Accueil</Link>
+              <Link href="/#brands" className="text-sm font-medium text-slate-500 hover:text-primary transition-colors">Marques</Link>
+              <Link href="/#guide" className="text-sm font-medium text-slate-500 hover:text-primary transition-colors">Guide</Link>
+              <Link href="/#about" className="text-sm font-medium text-slate-500 hover:text-primary transition-colors">À Propos</Link>
             </nav>
           </div>
           
           <div className="flex flex-col gap-6">
             <h4 className="text-[10px] font-black text-white uppercase tracking-[0.3em] italic">Légal</h4>
             <nav className="flex flex-col gap-3">
-              <Link href="/privacy" className="text-sm font-medium text-slate-500 hover:text-cyan-400 transition-colors">Confidentialité</Link>
-              <Link href="/terms" className="text-sm font-medium text-slate-500 hover:text-cyan-400 transition-colors">Conditions</Link>
-              <Link href="/cookies" className="text-sm font-medium text-slate-500 hover:text-cyan-400 transition-colors">Cookies</Link>
+              <Link href="/privacy" className="text-sm font-medium text-slate-500 hover:text-primary transition-colors">Confidentialité</Link>
+              <Link href="/terms" className="text-sm font-medium text-slate-500 hover:text-primary transition-colors">Conditions</Link>
+              <Link href="/cookies" className="text-sm font-medium text-slate-500 hover:text-primary transition-colors">Cookies</Link>
             </nav>
           </div>
         </div>
@@ -54,7 +54,7 @@ export const Footer: React.FC = () => {
 
         <div className="text-center">
           <p className="text-slate-600 text-[10px] font-bold uppercase tracking-[0.4em]">
-            © {currentYear} PLATEFORMECENTRALE.COM • TOUS DROITS RÉSERVÉS
+            © {currentYear} SPLATEFORMES.COM • TOUS DROITS RÉSERVÉS
           </p>
         </div>
       </div>
